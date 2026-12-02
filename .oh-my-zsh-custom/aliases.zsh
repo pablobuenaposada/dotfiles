@@ -27,3 +27,5 @@ vpndown() {
   done
   sudo dscacheutil -flushcache; sudo killall -HUP mDNSResponder
 }
+
+alias lockmytag-deploy='lockmytag -t "cd /opt/LockMyTag && git fetch && git reset --keep origin/main && just up-prod && docker system prune -a -f"'
